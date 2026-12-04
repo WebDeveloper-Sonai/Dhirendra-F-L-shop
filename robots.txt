@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://webdeveloper-sonai.github.io/Dhirendra-F-L-shop/sitemap.xml
