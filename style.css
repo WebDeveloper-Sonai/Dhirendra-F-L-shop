@@ -245,6 +245,32 @@ button{
     opacity: 0.35;
     cursor: default;
 }
+.photo-next:not(:disabled){
+    border-color: #22c55e;
+    background-color: #198754;
+    opacity: 1;
+}
+.photo-next:disabled{
+    border-color: #ef4444;
+    background-color: #dc3545;
+    opacity: 0.85;
+}
+.photo-next:not(:disabled):hover{
+    background-color: #20a866;
+}
+.photo-previous:not(:disabled){
+    border-color: #22c55e;
+    background-color: #198754;
+    opacity: 1;
+}
+.photo-previous:disabled{
+    border-color: #ef4444;
+    background-color: #dc3545;
+    opacity: 0.85;
+}
+.photo-previous:not(:disabled):hover{
+    background-color: #20a866;
+}
 .photos{
     display: flex;
     flex: 1 1 auto;
