@@ -145,6 +145,11 @@ const wineData = [
     backgroundColor:
       "linear-gradient(90deg, rgba(167,162,244,1) 0%, rgba(112,112,143,1) 35%, rgba(166,149,13,1) 100%)",
   },
+  {
+    name: "Kingfisher Beer",
+    backgroundColor:
+      "linear-gradient(90deg, rgba(176,18,32,1) 0%, rgba(224,42,52,1) 49%, rgba(255,200,70,1) 100%)",
+  },
 ];
 
 wineArray.forEach((element, index) => {

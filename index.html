@@ -74,6 +74,7 @@
             "description": "A beverage shop in Dhuturdaha, Deuli, Baburhat, Minakhan, Kolkata, with an online catalogue featuring whisky, beer, vodka, rum and brandy.",
             "image": "https://webdeveloper-sonai.github.io/Dhirendra-F-L-shop/logo.png",
             "logo": "https://webdeveloper-sonai.github.io/Dhirendra-F-L-shop/logo.png",
+            "hasMap": "https://maps.app.goo.gl/YAJ6xeBYTCS5yxU47",
             "address": {
               "@type": "PostalAddress",
               "streetAddress": "Dhuturdaha, Deuli, Baburhat",
@@ -397,6 +398,18 @@
                 class="static-wine"
               />
             </button>
+            <button
+              class="wine-wrapper"
+              type="button"
+              aria-pressed="false"
+              aria-label="Select Kingfisher Beer"
+            >
+              <img
+                src="./wines/kingfisher.png"
+                alt=""
+                class="static-wine"
+              />
+            </button>
           </div>
           <button
             class="photo-arrow photo-next"
@@ -498,6 +511,11 @@
           alt=""
           class="dynamic-wine-1"
         />
+        <img
+          src="./wines/kingfisher.png"
+          alt=""
+          class="dynamic-wine-1"
+        />
       </div>
       <div class="fruits-wheel" aria-hidden="true">
         <img
@@ -582,7 +600,48 @@
           class="dynamic-fruits-1"
         />
         <img src="./fruit/VAT 69.png" alt="" class="dynamic-fruits-1" />
+        <img
+          src="./fruit/kingfisher.png"
+          alt=""
+          class="dynamic-fruits-1"
+        />
       </div>
     </main>
+    <section class="shop-information" aria-labelledby="location-title">
+      <div class="shop-information-content">
+        <h2 id="location-title">Visit Dhirendra F.L. Shop</h2>
+        <div class="location-grid">
+          <div class="location-details">
+            <p><strong>Shop address</strong></p>
+            <address>
+              Dhuturdaha, Deuli, Baburhat<br />
+              Minakhan, Kolkata<br />
+              West Bengal, India
+            </address>
+            <p class="location-note">
+              Browse whisky, beer, vodka, rum and brandy, and use Google Maps for
+              directions to the shop.
+            </p>
+            <a
+              class="map-link"
+              href="https://maps.app.goo.gl/YAJ6xeBYTCS5yxU47"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Get directions
+            </a>
+          </div>
+          <div class="map-frame">
+            <iframe
+              title="Map showing Dhirendra F.L. Shop location"
+              src="https://www.google.com/maps?q=Dhirendra+F.L.+Shop,+Dhuturdaha,+Deuli,+Baburhat,+Minakhan,+Kolkata,+West+Bengal&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
   </body>
 </html>
